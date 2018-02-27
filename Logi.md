@@ -16,7 +16,7 @@ _Vastavad taskid:_
 * Mock-UP: Teenusetarbija saab otsida endale sobivat reisi. Vastutaja: Karl Erik, tähtaeg: 28.02.18
 * REST teenuste mapping ja konfiguratsioon. Vastutaja: Karl Erik, tähtaeg: 28.02.18
 
-2# **Sõiduotsijana** tahan pakkuda enda sõidukis kohta, et teenida raha(?) ning viia soovija sihtkohta, mis asub minu teekonnal või sihtpunktis.
+2# **Sõidupakkujana** tahan pakkuda enda sõidukis kohta, et teenida raha(?) ning viia soovija sihtkohta, mis asub minu teekonnal või sihtpunktis.
 _Vastavad taskid:_ 
 * Mock-UP: Sisselogitud teenusepakkuja saab sisestada oma reisi. Vastutaja: Kristjan Erik, tähtaeg: 25.02.18
 * Mock-UP: Teenusetarbija saab teha endale kasutajakonto (registreerimis API Gmaililt ja FB-lt) Vastutaja: Valeri, tähtaeg: 22.02.18
