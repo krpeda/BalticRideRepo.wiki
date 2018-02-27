@@ -4,7 +4,7 @@
 * Karl Erik Tass : Esialgsele disainile lisafunktsionaalsuse lisamine, iteratsioonide plaan, lisa kujunduselemendid
 * Valeri Krušinin: Esialgsele disanile  lisafunktsionaalsuse lisamine, HTMLi integratsiooniga tekkinud vigade lahendamine, mobiilivaate loomine, lisa kujunduselemendid
 
-### # User Stories:
+### User Stories:
 Eeldused järgnevateks taskide täitmiseks on need:
 * GitHub REPO ettevalmistus + esimesed commitid
 * Frameworkide valimine ning ettevalmistamine tööks
