@@ -6,4 +6,9 @@
 
 ### # User Stories:
 
+1# **Sõiduotsijana** tahan leida endale sobivat sõitu eelistatud lähtekoha ning sihtkohaga, et saada võimalikult soodsalt ning kiirelt kohale.
+_Vastavad taskid:_ 
+* Mock-UP: Teenusetarbija saab näha kõiki pakutavaid reise, ilma sisselogimata.
+* Mock-UP: Teenusetarbija saab otsida endale sobivat reisi.
+
 
