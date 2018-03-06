@@ -32,7 +32,13 @@ Stopperid / probleemid:
 
 ... arvame, et üldiselt läheb meil hästi, sest pole kunagi üksi grupi liige javaga kokku puutunud ega ka vastavate tööriistadega, sestap anname andeks üksteisele selle aeglase stardi, kuid järgnevad tegevused on meil eeldavalt planeeritud nii, et meie töö tempo ning efektiivsus tõuseks kordades :)
 
-Lean printsiibid:
+**Lean printsiibid:**
+* Kasutute tegevuste kõrvaldamine - aja kokkuhoid, hilinemiste vähendamine
+* Kvaliteedi tagamine - tagada et iga lahenduse element vastaks kogu arendamise ajal asjakohastele kvaliteetistandarditele.
+* teadmiste loomine - luua koodi kirjutades uusi teadmisi
+* Kohustuste edasi lükkamine - otsustada nii hilja kui võimalik, eriti otsuste puhul, mis on pöördumatud.
+* Kiire tarnimine - eesmärk vältida kõiki tegevusi, mis töökiirust alandavad.
+* Austus - õppida kuidas leppida eriarvamustega agressiivselt kõlamata.
 
  
 
