@@ -2,7 +2,9 @@ _Karl Erik Tass_
 
 ● Üldised funktsionaalsused, mis on mõeldud piiratud ligipääsuga, on nähtavad kõigile - pole hetkel eriõigustega kasutajaid. 
   Turvatud.
+
 ● Kasutame kolmanda osapoole JS, kuid testides ei olnud XSS võimaldatud. Turvatud.
+
 ● SQL injection on välistatud, kuna kasutame Java Persistance Access (JPA). Turvatud.
 
 Kokkuvõtteks võib öelda, et turvatestid on edukalt läbitud ning kohti, kus turvalisus oleks haavatav, ei ole.
