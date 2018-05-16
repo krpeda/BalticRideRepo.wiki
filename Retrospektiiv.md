@@ -23,7 +23,7 @@ Peamised probleemid seisnesid andmebaasi ja back endi vahelises suhtluses. Probl
 
 Muidu esines ka mitmeid väiksemaid probleeme, kuid need saime kiiresti parandatud. Meeskonna töö sujus kohati probleemselt ja esines kommunikatsiooni probleeme, kuid suures osas oli töö sujus. 
 
-Tegime mitmeid parandusi nii disanis, kui ka back endis. 3. sprindis sai lõpuks ka tehtud sõidule registreerimine.
+Tegime mitmeid parandusi nii disanis, kui ka back endis. 3. sprindis sai lõpuks ka tehtud sõidule registreerimine. Tekkis problem kiirotsinguga, kuna ühes arvutis kõik tööas, kuid teistes mitte.
 
 ### Mida õppida sellest sprindist?
 Kindlasti oleks pidanud varem tööd alustama, kuid kahjuks teise ainete koormuse tõttu ei olnud see võimalik. Töö muutus lõppus liiga kiireks ja pingeliseks ning kindlasti oleks me saavutanud palju parema lõpptulemuse, kuid oleksime saanud selle projectile rohkem keskenduda.  
