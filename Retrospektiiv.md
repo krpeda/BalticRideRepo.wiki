@@ -13,4 +13,17 @@ Meie meeskonnas tegeles 2 inimest Back-Endiga ning 1 inimene front-endiga kuid m
 
 Probleem oli ka Aureliaga, sest see käivitus ainult ühe tiimiliikme arvutis, teiste liikmete arvutis andis CMD tundmatu errori, mida ei oskanud ka Google kuidagi kommenteerida. Surnud ring. NPM install uuesti, ning natuke aega see Aurelia jälle töötas meie arvutites. Lõpuks saime aru, et meie repositorys on mingi sõltuvus ära kustunud ning sestap tekib ka meile aeg-ajalt selline error. Lõppude-lõpuks - problem solved!:)
 
-Probleeme jätkus ka JPA-ga sest ei olnud arusaama kuidas saata rest teenusega back-endi custom SQL lauseid (ehk selliseid meetodeid, mis erineksid tavalisest  CRUDist). Saime Google abiga tehtud, kuigi aega võttis. See teadmine, kuidas teha custom SQL lauseid ning neid reaalselt ka tööle panna backis ning edastada ka vastus fronti, on meile hea, sest enamik järgmistes sprintides tehtavatest meetoditest just seda kasutama hakkavadki :)
+Probleeme jätkus ka JPA-ga sest ei olnud arusaama kuidas saata rest teenusega back-endi custom SQL lauseid (ehk selliseid # meetodeid, mis erineksid tavalisest  CRUDist). Saime Google abiga tehtud, kuigi aega võttis. See teadmine, kuidas teha custom SQL lauseid ning neid reaalselt ka tööle panna backis ning edastada ka vastus fronti, on meile hea, sest enamik järgmistes sprintides tehtavatest meetoditest just seda kasutama hakkavadki :)
+
+
+
+# Retrospektiiv 2. ja 3. sprindi kohta
+
+Peamised probleemid seisnesid andmebaasi ja back endi vahelises suhtluses. Probleeme oli Date muutujate parsimisega andmebaasile sobivaks formaadiks. Lisaks sellele jätkus probleeme JPA Querytega. Lisaks esines suvaliselt lehe jooksutamisel probleem, kus leht ennast ei refreshinud ja muutus unresponsiviks.
+
+Muidu esines ka mitmeid väiksemaid probleeme, kuid need saime kiiresti parandatud. Meeskonna töö sujus kohati probleemselt ja esines kommunikatsiooni probleeme, kuid suures osas oli töö sujus. 
+
+Tegime mitmeid parandusi nii disanis, kui ka back endis. 3. sprindis sai lõpuks ka tehtud sõidule registreerimine.
+
+### Mida õppida sellest sprindist?
+Kindlasti oleks pidanud varem tööd alustama, kuid kahjuks teise ainete koormuse tõttu ei olnud see võimalik. Töö muutus lõppus liiga kiireks ja pingeliseks ning kindlasti oleks me saavutanud palju parema lõpptulemuse, kuid oleksime saanud selle projectile rohkem keskenduda.  
