@@ -1,1 +1,3 @@
-BalticRide on platvorm, mis võimaldab kasutajatel baltimaade siseselt otsida endale kohti sõidupakkujate autodel. Sõidpupakkuja võib olla iga kasutaja, kes läbib valideerimise protsessi. Sõite on võimalik otsida ning kõiki aktiivseid sõite on ka võimalik näha. Samuti saab sõidupakkuja lisada pildiga ilustatud autosid,millega nad sõite läbi viivad, et muuta pakkumise protsessi efektiivsemaks.
+BalticRide on platvorm, mis võimaldab kasutajatel Baltimaade siseselt otsida endale kohti sõidupakkujate autodel. Sõidupakkuja võib olla iga kasutaja, kes läbib valideerimise protsessi. Sõite on võimalik otsida ning kõiki aktiivseid sõite on ka võimalik näha. Samuti saab sõidupakkuja lisada pildiga ilustatud autosid,millega nad sõite läbi viivad, et muuta pakkumise protsessi efektiivsemaks.
+
+Toode on peamiselt mõeldud inimestele, kes ei soovi pikki vahemaid Baltimaade raames läbida oma sõiduki või muu transpordivahendiga ning kes otsivad odavat ja mugavat viisi.
